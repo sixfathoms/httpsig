@@ -64,9 +64,9 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "typescript": "^7.0.2",
-    "undici": "^8.14.0",
+    "undici": "^8.14.1",
     "vitest": "^5.1.2"
   }
 }
